@@ -734,7 +734,7 @@ public class MainActivity extends Activity implements Repo.Listener {
             addLine(box, "Source: " + it.subtitle, TEXT, false);
         }
         TextView hint = text(20, DIM, false);
-        hint.setText("Press BACK to return");
+        hint.setText("Press BACK to return\n\nmyJLT " + BuildConfig.VERSION + " · Unofficial community app · not affiliated with DMCC or JLT");
         hint.setPadding(0, px(40), 0, 0);
         box.addView(hint);
         FrameLayout.LayoutParams bp = flp(px(1050), -2, Gravity.CENTER_VERTICAL | Gravity.LEFT);
