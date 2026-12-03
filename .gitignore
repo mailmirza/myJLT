@@ -1,0 +1,6 @@
+*.apk
+*.zip
+*.keystore
+*.jks
+build/
+test/out/
