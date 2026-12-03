@@ -1,12 +1,19 @@
 # myJLT — what's on in JLT, on your Android TV
 
-A Netflix-style TV app for people who live or work in **Jumeirah Lakes Towers (JLT), Dubai**. It shows:
+A big-screen, remote-friendly TV app for people who live or work in **Jumeirah Lakes Towers (JLT), Dubai**. It shows:
 
 - **Coming up in JLT** – the next 5 community events from the JLT calendar
 - **Cinema Under the Stars** – the next 2 open-air films at JLT Park
 - **Top 5 JLT news** – the latest JLT stories from official UAE sources only (WAM, Dubai Media Office, DMCC, RTA, Dubai Municipality, Dubai Police and other `.gov.ae` sites)
 
 Move with the remote and the big preview at the top follows you. Press **OK** on any card for details and a **QR code** to open the original page on your phone.
+
+![myJLT home screen on Android TV](screenshots/01-home.png)
+
+| | |
+|---|---|
+| ![Browsing upcoming events](screenshots/02-events.png) <br> **Events:** the preview follows the card you select | ![Cinema Under the Stars row](screenshots/03-cinema.png) <br> **Cinema:** the next open-air films at JLT Park |
+| ![Top 5 JLT news](screenshots/04-news.png) <br> **News:** latest JLT stories from official sources | ![Event details with QR code](screenshots/05-details.png) <br> **Details:** press OK, scan the QR to open on your phone |
 
 > **Unofficial community app.** myJLT is not affiliated with, endorsed by or connected to DMCC or JLT. Event, cinema and news content belongs to its publishers; the app shows titles, dates and short descriptions with links back to the source.
 

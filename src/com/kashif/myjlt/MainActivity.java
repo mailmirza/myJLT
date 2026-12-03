@@ -42,7 +42,7 @@ import java.util.Locale;
 import java.util.Map;
 
 /**
- * myJLT — Netflix-style home for Jumeirah Lakes Towers.
+ * myJLT — a big-screen home for Jumeirah Lakes Towers.
  * Hero preview on top follows focus; three rows below: events, cinema, news.
  */
 public class MainActivity extends Activity implements Repo.Listener {
@@ -598,7 +598,7 @@ public class MainActivity extends Activity implements Repo.Listener {
         return s.length() > 22 ? s.substring(0, 22).trim() + "…" : s;
     }
 
-    /** Netflix "Top 10" style outlined numeral. */
+    /** Large outlined rank numeral for the news row. */
     static class RankView extends View {
         final String n;
         final Paint stroke = new Paint(Paint.ANTI_ALIAS_FLAG), fill = new Paint(Paint.ANTI_ALIAS_FLAG);
